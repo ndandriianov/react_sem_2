@@ -1,0 +1,49 @@
+.task {
+    background-color: darkgrey;
+    margin: 5px;
+    padding: 5px;
+    display: block;
+    border-radius: 10px;
+    max-width: 100%;
+}
+
+.complete {
+    background-color: green;
+}
+
+.taskLabel {
+    color: darkblue;
+    white-space: normal;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+.button {
+    border-radius: 3px;
+    border: 1px gray;
+    background-color: deepskyblue;
+}
+
+.wrapper {
+    margin-left: 20rem;
+    margin-right: 20rem;
+    box-sizing: border-box;
+    border: 1px solid darkgrey;
+}
+
+@media (max-width: 1200px) {
+    .wrapper {
+        margin-left: 1rem;
+        margin-right: 1rem;
+    }
+}
+
+.innerWrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    /*min-height: 100vh;*/
+    box-sizing: border-box;
+    border: 1px solid darkgrey;
+    max-width: 100%;
+}
